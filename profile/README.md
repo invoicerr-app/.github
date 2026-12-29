@@ -1,8 +1,8 @@
 [![Invoicerr](https://raw.githubusercontent.com/invoicerr-app/brand/main/social/og.jpg)](https://invoicerr.app)
 
-Open-source invoicing you can host yourself today, or use in our cloud when it opens in November
-2026: quotes, invoices, payments and the paperwork that follows, including the e-invoicing rules of
-the country you bill from.
+Open-source invoicing you can host yourself today, or use in our cloud when it opens:
+quotes, invoices, payments and the paperwork that follows, including the e-invoicing rules of the
+country you bill from.
 
 [Website](https://invoicerr.app) · [Waiting list](https://my.invoicerr.app) · [Documentation](https://docs.invoicerr.app) · [Source code](https://github.com/invoicerr-app/invoicerr) · [Discord](https://discord.gg/6sDwqXFqnK)
 
@@ -33,7 +33,7 @@ filled in, and every fact carries the legal text it comes from. See the
 
 ## Two ways to run it
 
-| | Cloud, from November 2026 | Self-hosted, today |
+| | Cloud, coming soon | Self-hosted, today |
 | --- | --- | --- |
 | Where | [my.invoicerr.app](https://my.invoicerr.app), not open yet | Your own server, with Docker or the Helm chart |
 | Price | From $15 a month, 14-day free trial once it opens | Free, every feature, no seat limit |
@@ -62,7 +62,6 @@ setup and the test suites. Translations are managed on
 
 ## License
 
-Invoicerr is dual-licensed:
-[AGPL-3.0](https://github.com/invoicerr-app/invoicerr/blob/dev/LICENSE) for open-source use, and a
-[commercial license](https://github.com/invoicerr-app/invoicerr/blob/dev/LICENSE.COMMERCIAL.md) for
-offering it as a paid service.
+[AGPL-3.0](https://github.com/invoicerr-app/invoicerr/blob/dev/LICENSE): free for any use,
+commercial included. If you run a modified version as a network service, you offer its source to the
+people using it (section 13). There is no second licence.
